@@ -1,0 +1,32 @@
+// Loops on Array
+// Find smallest/largest in Array
+
+#include<iostream>
+#include<climits>
+//#include<algorithm>
+using namespace std;
+
+int main()
+{
+    int nums[] = {5, 15, 22, 1, -15, 24};
+    int size = 6;
+
+    int smallest = INT_MAX;
+    for(int i=0; i<size; i++)
+    {
+        if(nums[i] < smallest)
+        {
+            smallest = nums[i];
+        }
+    }
+    cout<<"Smallest = "<<smallest<<endl;
+    
+    int largest = INT_MIN;
+    for(int i=0; i<size; i++)
+    {
+        largest = max(nums[i], largest);
+    }
+    cout<<"Largest element = "<<largest<<endl;
+    
+    return 0;
+}
